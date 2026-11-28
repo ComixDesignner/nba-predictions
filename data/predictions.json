@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-11-28T14:33:25.410350+00:00",
+  "updated_at_utc": "2026-11-28T21:54:12.484105+00:00",
   "slate_date_et": "2026-11-28",
   "ratings_through_et": "2026-11-27",
   "teams": [
@@ -213,8 +213,16 @@
           "home_probability": 0.6704637348623571,
           "away_probability": 0.3295362651376429,
           "home_margin": 5.70231111839005,
-          "recorded_at_utc": "2026-11-28T14:33:25.410185+00:00",
+          "recorded_at_utc": "2026-11-28T21:54:12.483940+00:00",
           "injury_report_at_utc": null
+        },
+        "PA3": {
+          "model_version": "PA3_roster",
+          "home_probability": 0.5950222912625391,
+          "away_probability": 0.40497770873746086,
+          "home_margin": 2.935307416190285,
+          "recorded_at_utc": "2026-11-28T21:54:12.483940+00:00",
+          "injury_report_at_utc": "2026-11-28T21:45:00+00:00"
         }
       }
     },
@@ -231,8 +239,16 @@
           "home_probability": 0.163494862189866,
           "away_probability": 0.836505137810134,
           "home_margin": -12.68985329797518,
-          "recorded_at_utc": "2026-11-28T14:33:25.410185+00:00",
+          "recorded_at_utc": "2026-11-28T21:54:12.483940+00:00",
           "injury_report_at_utc": null
+        },
+        "PA3": {
+          "model_version": "PA3_roster",
+          "home_probability": 0.16284530526830943,
+          "away_probability": 0.8371546947316906,
+          "home_margin": -12.57648124618914,
+          "recorded_at_utc": "2026-11-28T21:54:12.483940+00:00",
+          "injury_report_at_utc": "2026-11-28T21:45:00+00:00"
         }
       }
     },
@@ -249,8 +265,16 @@
           "home_probability": 0.7726829224143877,
           "away_probability": 0.22731707758561226,
           "home_margin": 9.592424305179012,
-          "recorded_at_utc": "2026-11-28T14:33:25.410185+00:00",
+          "recorded_at_utc": "2026-11-28T21:54:12.483940+00:00",
           "injury_report_at_utc": null
+        },
+        "PA3": {
+          "model_version": "PA3_roster",
+          "home_probability": 0.813646208995743,
+          "away_probability": 0.18635379100425697,
+          "home_margin": 11.591352638088434,
+          "recorded_at_utc": "2026-11-28T21:54:12.483940+00:00",
+          "injury_report_at_utc": "2026-11-28T21:45:00+00:00"
         }
       }
     }
@@ -617,9 +641,9 @@
         "model": "PA3",
         "n": 69,
         "accuracy": 0.5797101449275363,
-        "brier": 0.2271917222476887,
+        "brier": 0.22719172224768872,
         "log_loss": 0.6424564011463902,
-        "margin_mae": 9.469319589241834
+        "margin_mae": 9.469319589241836
       },
       {
         "model": "V1",
