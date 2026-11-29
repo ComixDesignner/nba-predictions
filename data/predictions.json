@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-11-29T03:18:30.082311+00:00",
-  "slate_date_et": "2026-11-28",
-  "ratings_through_et": "2026-11-27",
+  "updated_at_utc": "2026-11-29T12:38:31.878172+00:00",
+  "slate_date_et": "2026-11-29",
+  "ratings_through_et": "2026-11-28",
   "teams": [
     {
       "id": "1610612737",
@@ -157,130 +157,254 @@
   ],
   "games": [
     {
-      "id": "401910046",
-      "tip_at_utc": "2026-11-28T22:00:00+00:00",
+      "id": "401910054",
+      "tip_at_utc": "2026-11-29T20:30:00+00:00",
+      "away": "1610612748",
+      "home": "1610612739",
+      "status": "scheduled",
+      "score": null,
+      "forecasts": {
+        "V1": {
+          "model_version": "V1_reference",
+          "home_probability": 0.5328860474808322,
+          "away_probability": 0.46711395251916776,
+          "home_margin": 0.9295587850892735,
+          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
+          "injury_report_at_utc": null
+        },
+        "PA3": {
+          "model_version": "PA3_roster",
+          "home_probability": 0.5052389400394786,
+          "away_probability": 0.49476105996052144,
+          "home_margin": -0.0012458961649990385,
+          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
+          "injury_report_at_utc": "2026-11-29T12:30:00+00:00"
+        }
+      }
+    },
+    {
+      "id": "401910051",
+      "tip_at_utc": "2026-11-29T21:00:00+00:00",
+      "away": "1610612747",
+      "home": "1610612763",
+      "status": "scheduled",
+      "score": null,
+      "forecasts": {
+        "V1": {
+          "model_version": "V1_reference",
+          "home_probability": 0.556351157849285,
+          "away_probability": 0.443648842150715,
+          "home_margin": 1.7772617344950217,
+          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
+          "injury_report_at_utc": null
+        },
+        "PA3": {
+          "model_version": "PA3_roster",
+          "home_probability": 0.5352150319919379,
+          "away_probability": 0.4647849680080621,
+          "home_margin": 1.057959997323759,
+          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
+          "injury_report_at_utc": "2026-11-29T12:30:00+00:00"
+        }
+      }
+    },
+    {
+      "id": "401910052",
+      "tip_at_utc": "2026-11-29T21:00:00+00:00",
+      "away": "1610612738",
+      "home": "1610612759",
+      "status": "scheduled",
+      "score": null,
+      "forecasts": {
+        "PA3": {
+          "model_version": "PA3_roster",
+          "home_probability": 0.5910284510799397,
+          "away_probability": 0.40897154892006027,
+          "home_margin": 2.763660599600071,
+          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
+          "injury_report_at_utc": "2026-11-29T12:30:00+00:00"
+        },
+        "V1": {
+          "model_version": "V1_reference",
+          "home_probability": 0.6227476925559495,
+          "away_probability": 0.37725230744405047,
+          "home_margin": 3.9164455443771677,
+          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
+          "injury_report_at_utc": null
+        }
+      }
+    },
+    {
+      "id": "401910053",
+      "tip_at_utc": "2026-11-29T22:00:00+00:00",
+      "away": "1610612756",
+      "home": "1610612762",
+      "status": "scheduled",
+      "score": null,
+      "forecasts": {
+        "V1": {
+          "model_version": "V1_reference",
+          "home_probability": 0.37502986012309797,
+          "away_probability": 0.6249701398769021,
+          "home_margin": -3.844297933571826,
+          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
+          "injury_report_at_utc": null
+        },
+        "PA3": {
+          "model_version": "PA3_roster",
+          "home_probability": 0.34744459000520445,
+          "away_probability": 0.6525554099947956,
+          "home_margin": -4.801518774182986,
+          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
+          "injury_report_at_utc": "2026-11-29T12:30:00+00:00"
+        }
+      }
+    },
+    {
+      "id": "401910055",
+      "tip_at_utc": "2026-11-29T23:00:00+00:00",
       "away": "1610612753",
-      "home": "1610612764",
-      "status": "final",
-      "score": [
-        116,
-        91
-      ],
-      "forecasts": {
-        "V1": {
-          "model_version": "V1_reference",
-          "home_probability": 0.4589110205984678,
-          "away_probability": 0.5410889794015322,
-          "home_margin": -1.1631084693152003,
-          "recorded_at_utc": "2026-11-28T14:33:25.410185+00:00",
-          "injury_report_at_utc": null
-        },
-        "PA3": {
-          "model_version": "PA3_roster",
-          "home_probability": 0.4120067929340125,
-          "away_probability": 0.5879932070659875,
-          "home_margin": -2.75462709873902,
-          "recorded_at_utc": "2026-11-28T14:33:25.410185+00:00",
-          "injury_report_at_utc": "2026-11-28T14:15:00+00:00"
-        }
-      }
-    },
-    {
-      "id": "401910047",
-      "tip_at_utc": "2026-11-28T23:00:00+00:00",
-      "away": "1610612751",
-      "home": "1610612766",
-      "status": "final",
-      "score": [
-        118,
-        116
-      ],
-      "forecasts": {
-        "V1": {
-          "model_version": "V1_reference",
-          "home_probability": 0.7589696988647994,
-          "away_probability": 0.24103030113520063,
-          "home_margin": 9.072777234109182,
-          "recorded_at_utc": "2026-11-28T14:33:25.410185+00:00",
-          "injury_report_at_utc": null
-        }
-      }
-    },
-    {
-      "id": "401910048",
-      "tip_at_utc": "2026-11-29T01:00:00+00:00",
-      "away": "1610612754",
-      "home": "1610612741",
-      "status": "live",
+      "home": "1610612765",
+      "status": "scheduled",
       "score": null,
       "forecasts": {
         "V1": {
           "model_version": "V1_reference",
-          "home_probability": 0.6704637348623571,
-          "away_probability": 0.3295362651376429,
-          "home_margin": 5.70231111839005,
-          "recorded_at_utc": "2026-11-28T21:54:12.483940+00:00",
+          "home_probability": 0.8069680757841433,
+          "away_probability": 0.1930319242158567,
+          "home_margin": 11.415150743413054,
+          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
           "injury_report_at_utc": null
-        },
-        "PA3": {
-          "model_version": "PA3_roster",
-          "home_probability": 0.5950222912625391,
-          "away_probability": 0.40497770873746086,
-          "home_margin": 2.935307416190285,
-          "recorded_at_utc": "2026-11-28T21:54:12.483940+00:00",
-          "injury_report_at_utc": "2026-11-28T21:45:00+00:00"
         }
       }
     },
     {
-      "id": "401910049",
-      "tip_at_utc": "2026-11-29T01:00:00+00:00",
-      "away": "1610612760",
-      "home": "1610612749",
-      "status": "final",
+      "id": "401910056",
+      "tip_at_utc": "2026-11-29T23:00:00+00:00",
+      "away": "1610612737",
+      "home": "1610612752",
+      "status": "scheduled",
       "score": null,
       "forecasts": {
         "V1": {
           "model_version": "V1_reference",
-          "home_probability": 0.163494862189866,
-          "away_probability": 0.836505137810134,
-          "home_margin": -12.68985329797518,
-          "recorded_at_utc": "2026-11-28T21:54:12.483940+00:00",
+          "home_probability": 0.6481018700040477,
+          "away_probability": 0.35189812999595227,
+          "home_margin": 4.743008129818293,
+          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
           "injury_report_at_utc": null
         },
         "PA3": {
           "model_version": "PA3_roster",
-          "home_probability": 0.16284530526830943,
-          "away_probability": 0.8371546947316906,
-          "home_margin": -12.57648124618914,
-          "recorded_at_utc": "2026-11-28T21:54:12.483940+00:00",
-          "injury_report_at_utc": "2026-11-28T21:45:00+00:00"
+          "home_probability": 0.6220197548670485,
+          "away_probability": 0.3779802451329515,
+          "home_margin": 3.7567815438802294,
+          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
+          "injury_report_at_utc": "2026-11-29T12:30:00+00:00"
         }
       }
     },
     {
-      "id": "401910050",
-      "tip_at_utc": "2026-11-29T01:30:00+00:00",
-      "away": "1610612755",
-      "home": "1610612745",
-      "status": "live",
+      "id": "401910057",
+      "tip_at_utc": "2026-11-29T23:00:00+00:00",
+      "away": "1610612743",
+      "home": "1610612761",
+      "status": "scheduled",
       "score": null,
       "forecasts": {
         "V1": {
           "model_version": "V1_reference",
-          "home_probability": 0.7726829224143877,
-          "away_probability": 0.22731707758561226,
-          "home_margin": 9.592424305179012,
-          "recorded_at_utc": "2026-11-28T21:54:12.483940+00:00",
+          "home_probability": 0.5080651093387956,
+          "away_probability": 0.49193489066120444,
+          "home_margin": 0.23512254874316318,
+          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
           "injury_report_at_utc": null
         },
         "PA3": {
           "model_version": "PA3_roster",
-          "home_probability": 0.813646208995743,
-          "away_probability": 0.18635379100425697,
-          "home_margin": 11.591352638088434,
-          "recorded_at_utc": "2026-11-28T21:54:12.483940+00:00",
-          "injury_report_at_utc": "2026-11-28T21:45:00+00:00"
+          "home_probability": 0.4437274690691233,
+          "away_probability": 0.5562725309308767,
+          "home_margin": -1.8832557010770636,
+          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
+          "injury_report_at_utc": "2026-11-29T12:30:00+00:00"
+        }
+      }
+    },
+    {
+      "id": "401910058",
+      "tip_at_utc": "2026-11-29T23:00:00+00:00",
+      "away": "1610612740",
+      "home": "1610612757",
+      "status": "scheduled",
+      "score": null,
+      "forecasts": {
+        "PA3": {
+          "model_version": "PA3_roster",
+          "home_probability": 0.884787960767533,
+          "away_probability": 0.11521203923246703,
+          "home_margin": 15.570167006915888,
+          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
+          "injury_report_at_utc": "2026-11-29T12:30:00+00:00"
+        },
+        "V1": {
+          "model_version": "V1_reference",
+          "home_probability": 0.8782948956187583,
+          "away_probability": 0.12170510438124171,
+          "home_margin": 15.216504587444021,
+          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
+          "injury_report_at_utc": null
+        }
+      }
+    },
+    {
+      "id": "401910059",
+      "tip_at_utc": "2026-11-30T01:30:00+00:00",
+      "away": "1610612746",
+      "home": "1610612744",
+      "status": "scheduled",
+      "score": null,
+      "forecasts": {
+        "PA3": {
+          "model_version": "PA3_roster",
+          "home_probability": 0.6164753439538875,
+          "away_probability": 0.3835246560461125,
+          "home_margin": 3.5174285817135083,
+          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
+          "injury_report_at_utc": "2026-11-29T12:30:00+00:00"
+        },
+        "V1": {
+          "model_version": "V1_reference",
+          "home_probability": 0.6612590345950369,
+          "away_probability": 0.3387409654049631,
+          "home_margin": 5.186840447959421,
+          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
+          "injury_report_at_utc": null
+        }
+      }
+    },
+    {
+      "id": "401910060",
+      "tip_at_utc": "2026-11-30T02:00:00+00:00",
+      "away": "1610612750",
+      "home": "1610612758",
+      "status": "scheduled",
+      "score": null,
+      "forecasts": {
+        "V1": {
+          "model_version": "V1_reference",
+          "home_probability": 0.16261063121695768,
+          "away_probability": 0.8373893687830423,
+          "home_margin": -12.725459800079197,
+          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
+          "injury_report_at_utc": null
+        },
+        "PA3": {
+          "model_version": "PA3_roster",
+          "home_probability": 0.21303131395637825,
+          "away_probability": 0.7869686860436218,
+          "home_margin": -9.79297867990871,
+          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
+          "injury_report_at_utc": "2026-11-29T12:30:00+00:00"
         }
       }
     }
@@ -291,330 +415,330 @@
       "team": "1610612759",
       "wins": 16,
       "losses": 4,
-      "strength": 7.5542,
-      "sos": -0.0766,
-      "offense": 116.3124,
-      "defense": 108.5683,
-      "net": 7.7441
+      "strength": 7.5401,
+      "sos": 0.0013,
+      "offense": 116.3593,
+      "defense": 108.6262,
+      "net": 7.7332
     },
     {
       "rank": 2,
-      "team": "1610612750",
-      "wins": 14,
-      "losses": 6,
-      "strength": 5.9172,
-      "sos": 0.901,
-      "offense": 113.5506,
-      "defense": 107.895,
-      "net": 5.6556
+      "team": "1610612745",
+      "wins": 15,
+      "losses": 5,
+      "strength": 6.7698,
+      "sos": 0.5967,
+      "offense": 119.6099,
+      "defense": 112.551,
+      "net": 7.0589
     },
     {
       "rank": 3,
-      "team": "1610612757",
-      "wins": 13,
+      "team": "1610612750",
+      "wins": 14,
       "losses": 6,
-      "strength": 5.8355,
-      "sos": 2.3528,
-      "offense": 115.5688,
-      "defense": 109.701,
-      "net": 5.8677
+      "strength": 5.8936,
+      "sos": 1.0129,
+      "offense": 113.5737,
+      "defense": 107.9285,
+      "net": 5.6452
     },
     {
       "rank": 4,
       "team": "1610612738",
       "wins": 12,
       "losses": 7,
-      "strength": 5.7668,
-      "sos": -2.8152,
-      "offense": 113.6036,
-      "defense": 107.5538,
-      "net": 6.0498
+      "strength": 5.8206,
+      "sos": -2.6568,
+      "offense": 113.6602,
+      "defense": 107.5652,
+      "net": 6.095
     },
     {
       "rank": 5,
-      "team": "1610612745",
-      "wins": 14,
-      "losses": 5,
-      "strength": 5.3512,
-      "sos": 0.6135,
-      "offense": 118.7356,
-      "defense": 113.1869,
-      "net": 5.5488
+      "team": "1610612757",
+      "wins": 13,
+      "losses": 6,
+      "strength": 5.7387,
+      "sos": 2.2911,
+      "offense": 115.5128,
+      "defense": 109.7449,
+      "net": 5.7679
     },
     {
       "rank": 6,
       "team": "1610612752",
       "wins": 12,
       "losses": 7,
-      "strength": 4.7396,
-      "sos": -0.6125,
-      "offense": 114.0922,
-      "defense": 109.3484,
-      "net": 4.7437
+      "strength": 4.6705,
+      "sos": -0.7402,
+      "offense": 114.1248,
+      "defense": 109.4513,
+      "net": 4.6735
     },
     {
       "rank": 7,
       "team": "1610612765",
       "wins": 12,
       "losses": 6,
-      "strength": 4.4804,
-      "sos": -1.9361,
-      "offense": 113.566,
-      "defense": 109.109,
-      "net": 4.457
+      "strength": 4.4213,
+      "sos": -2.1078,
+      "offense": 113.537,
+      "defense": 109.1528,
+      "net": 4.3842
     },
     {
       "rank": 8,
-      "team": "1610612760",
-      "wins": 10,
-      "losses": 9,
-      "strength": 3.2355,
-      "sos": 1.2177,
-      "offense": 114.2255,
-      "defense": 111.1338,
-      "net": 3.0917
-    },
-    {
-      "rank": 9,
       "team": "1610612747",
       "wins": 15,
       "losses": 4,
-      "strength": 3.1583,
-      "sos": -1.3051,
-      "offense": 115.4633,
-      "defense": 112.3904,
-      "net": 3.0729
+      "strength": 3.1649,
+      "sos": -1.2163,
+      "offense": 115.4722,
+      "defense": 112.3944,
+      "net": 3.0778
     },
     {
-      "rank": 10,
+      "rank": 9,
       "team": "1610612763",
       "wins": 15,
       "losses": 5,
-      "strength": 3.0794,
-      "sos": -1.9771,
-      "offense": 116.7887,
-      "defense": 113.7016,
-      "net": 3.0871
+      "strength": 2.9692,
+      "sos": -2.0676,
+      "offense": 116.7216,
+      "defense": 113.7454,
+      "net": 2.9762
+    },
+    {
+      "rank": 10,
+      "team": "1610612760",
+      "wins": 10,
+      "losses": 10,
+      "strength": 2.5042,
+      "sos": 0.7037,
+      "offense": 114.28,
+      "defense": 111.873,
+      "net": 2.4071
     },
     {
       "rank": 11,
       "team": "1610612737",
       "wins": 12,
       "losses": 6,
-      "strength": 2.2501,
-      "sos": -2.2518,
-      "offense": 111.6649,
-      "defense": 109.3926,
-      "net": 2.2723
+      "strength": 2.2566,
+      "sos": -2.2159,
+      "offense": 111.6675,
+      "defense": 109.3987,
+      "net": 2.2688
     },
     {
       "rank": 12,
       "team": "1610612743",
       "wins": 11,
       "losses": 6,
-      "strength": 2.0034,
-      "sos": 0.6731,
-      "offense": 116.0577,
-      "defense": 114.2364,
-      "net": 1.8214
+      "strength": 2.1072,
+      "sos": 0.8154,
+      "offense": 116.1628,
+      "defense": 114.2273,
+      "net": 1.9354
     },
     {
       "rank": 13,
       "team": "1610612748",
       "wins": 11,
       "losses": 7,
-      "strength": 1.7287,
-      "sos": 0.176,
-      "offense": 116.4197,
-      "defense": 114.9518,
-      "net": 1.4679
+      "strength": 1.6918,
+      "sos": 0.1397,
+      "offense": 116.3887,
+      "defense": 114.9563,
+      "net": 1.4324
     },
     {
       "rank": 14,
-      "team": "1610612755",
-      "wins": 16,
-      "losses": 4,
-      "strength": 1.3024,
-      "sos": -1.776,
-      "offense": 114.5534,
-      "defense": 113.4522,
-      "net": 1.1012
+      "team": "1610612761",
+      "wins": 7,
+      "losses": 11,
+      "strength": 0.4743,
+      "sos": -1.0662,
+      "offense": 114.307,
+      "defense": 113.5829,
+      "net": 0.724
     },
     {
       "rank": 15,
       "team": "1610612739",
       "wins": 9,
       "losses": 10,
-      "strength": 0.4664,
-      "sos": -0.2849,
-      "offense": 116.2396,
-      "defense": 115.9362,
-      "net": 0.3034
+      "strength": 0.3253,
+      "sos": -0.6029,
+      "offense": 116.1549,
+      "defense": 116.0017,
+      "net": 0.1532
     },
     {
       "rank": 16,
-      "team": "1610612761",
-      "wins": 7,
-      "losses": 11,
-      "strength": 0.466,
-      "sos": -1.1012,
-      "offense": 114.3131,
-      "defense": 113.5891,
-      "net": 0.7239
-    },
-    {
-      "rank": 17,
       "team": "1610612756",
       "wins": 9,
       "losses": 9,
-      "strength": 0.1215,
-      "sos": 1.2253,
-      "offense": 114.0947,
-      "defense": 113.9685,
-      "net": 0.1262
+      "strength": 0.25,
+      "sos": 1.4398,
+      "offense": 114.165,
+      "defense": 113.8982,
+      "net": 0.2668
     },
     {
-      "rank": 18,
+      "rank": 17,
       "team": "1610612742",
       "wins": 12,
       "losses": 7,
-      "strength": 0.0536,
-      "sos": 1.1117,
-      "offense": 112.7496,
-      "defense": 112.8035,
-      "net": -0.0538
+      "strength": 0.1083,
+      "sos": 1.2331,
+      "offense": 112.8118,
+      "defense": 112.7973,
+      "net": 0.0145
+    },
+    {
+      "rank": 18,
+      "team": "1610612755",
+      "wins": 16,
+      "losses": 5,
+      "strength": -0.0667,
+      "sos": -1.1887,
+      "offense": 113.9461,
+      "defense": 114.2977,
+      "net": -0.3516
     },
     {
       "rank": 19,
       "team": "1610612744",
       "wins": 10,
       "losses": 9,
-      "strength": -1.1343,
-      "sos": 2.1015,
-      "offense": 111.3362,
-      "defense": 112.7362,
-      "net": -1.4001
+      "strength": -1.0445,
+      "sos": 2.2934,
+      "offense": 111.4487,
+      "defense": 112.749,
+      "net": -1.3004
     },
     {
       "rank": 20,
       "team": "1610612753",
-      "wins": 7,
+      "wins": 8,
       "losses": 10,
-      "strength": -2.8607,
-      "sos": -0.6567,
-      "offense": 111.5257,
-      "defense": 113.8852,
-      "net": -2.3595
+      "strength": -1.7469,
+      "sos": -1.1443,
+      "offense": 112.0925,
+      "defense": 113.216,
+      "net": -1.1235
     },
     {
       "rank": 21,
       "team": "1610612741",
-      "wins": 6,
+      "wins": 7,
       "losses": 12,
-      "strength": -2.9676,
-      "sos": 0.3109,
-      "offense": 113.4303,
-      "defense": 116.1396,
-      "net": -2.7093
+      "strength": -3.1648,
+      "sos": -0.1871,
+      "offense": 113.1136,
+      "defense": 116.0931,
+      "net": -2.9794
     },
     {
       "rank": 22,
       "team": "1610612754",
       "wins": 6,
-      "losses": 13,
-      "strength": -3.7208,
-      "sos": -0.0615,
-      "offense": 110.2643,
-      "defense": 113.7921,
-      "net": -3.5279
+      "losses": 14,
+      "strength": -3.7823,
+      "sos": -0.5601,
+      "offense": 110.1076,
+      "defense": 113.6515,
+      "net": -3.5439
     },
     {
       "rank": 23,
       "team": "1610612746",
       "wins": 4,
       "losses": 14,
-      "strength": -3.9035,
-      "sos": 1.1694,
-      "offense": 111.3995,
-      "defense": 115.5736,
-      "net": -4.1741
+      "strength": -3.8393,
+      "sos": 1.1763,
+      "offense": 111.4379,
+      "defense": 115.5394,
+      "net": -4.1015
     },
     {
       "rank": 24,
       "team": "1610612766",
       "wins": 4,
-      "losses": 13,
-      "strength": -4.2315,
-      "sos": -0.9003,
-      "offense": 109.3935,
-      "defense": 113.8897,
-      "net": -4.4962
+      "losses": 14,
+      "strength": -4.603,
+      "sos": -1.6231,
+      "offense": 109.8054,
+      "defense": 114.7521,
+      "net": -4.9467
     },
     {
       "rank": 25,
       "team": "1610612762",
       "wins": 3,
       "losses": 17,
-      "strength": -4.8642,
-      "sos": 3.5809,
-      "offense": 109.1945,
-      "defense": 114.1739,
-      "net": -4.9794
+      "strength": -4.7726,
+      "sos": 3.7604,
+      "offense": 109.3129,
+      "defense": 114.188,
+      "net": -4.8751
     },
     {
       "rank": 26,
-      "team": "1610612764",
-      "wins": 7,
-      "losses": 12,
-      "strength": -5.5033,
-      "sos": -1.1949,
-      "offense": 111.0701,
-      "defense": 116.3768,
-      "net": -5.3067
-    },
-    {
-      "rank": 27,
       "team": "1610612740",
       "wins": 6,
       "losses": 14,
-      "strength": -5.8017,
-      "sos": 0.4258,
-      "offense": 111.1128,
-      "defense": 116.8103,
-      "net": -5.6975
+      "strength": -5.7736,
+      "sos": 0.424,
+      "offense": 111.1454,
+      "defense": 116.8057,
+      "net": -5.6602
+    },
+    {
+      "rank": 27,
+      "team": "1610612749",
+      "wins": 3,
+      "losses": 18,
+      "strength": -6.346,
+      "sos": 1.3632,
+      "offense": 110.4378,
+      "defense": 116.8369,
+      "net": -6.3991
     },
     {
       "rank": 28,
-      "team": "1610612749",
-      "wins": 2,
-      "losses": 18,
-      "strength": -7.0632,
-      "sos": 1.3735,
-      "offense": 109.7426,
-      "defense": 116.8132,
-      "net": -7.0706
+      "team": "1610612764",
+      "wins": 7,
+      "losses": 13,
+      "strength": -6.5023,
+      "sos": -1.2517,
+      "offense": 110.4726,
+      "defense": 116.9092,
+      "net": -6.4366
     },
     {
       "rank": 29,
       "team": "1610612758",
       "wins": 2,
       "losses": 16,
-      "strength": -7.5087,
-      "sos": 3.9523,
-      "offense": 110.0783,
-      "defense": 117.2277,
-      "net": -7.1493
+      "strength": -7.4729,
+      "sos": 4.0018,
+      "offense": 110.1441,
+      "defense": 117.25,
+      "net": -7.1059
     },
     {
       "rank": 30,
       "team": "1610612751",
-      "wins": 4,
+      "wins": 5,
       "losses": 14,
-      "strength": -7.9508,
-      "sos": -1.1605,
-      "offense": 110.5786,
-      "defense": 118.7888,
-      "net": -8.2103
+      "strength": -7.5914,
+      "sos": -1.7231,
+      "offense": 111.3262,
+      "defense": 119.1163,
+      "net": -7.79
     }
   ],
   "historical": {
@@ -639,25 +763,25 @@
     ]
   },
   "prospective": {
-    "graded": 70,
+    "graded": 73,
     "target": 200,
     "minimum": 20,
     "rows": [
       {
         "model": "PA3",
-        "n": 70,
-        "accuracy": 0.5857142857142857,
-        "brier": 0.22637112046448987,
-        "log_loss": 0.6408647366122862,
-        "margin_mae": 9.651834636556396
+        "n": 73,
+        "accuracy": 0.589041095890411,
+        "brier": 0.22939097390988364,
+        "log_loss": 0.6493270162886897,
+        "margin_mae": 9.925326857304636
       },
       {
         "model": "V1",
-        "n": 70,
-        "accuracy": 0.6,
-        "brier": 0.22116058420227117,
-        "log_loss": 0.6302675771532421,
-        "margin_mae": 9.622071191231111
+        "n": 73,
+        "accuracy": 0.6027397260273972,
+        "brier": 0.22385272525403643,
+        "log_loss": 0.638183236762788,
+        "margin_mae": 9.963626349278957
       }
     ]
   }
