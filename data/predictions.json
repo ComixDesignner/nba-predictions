@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-11-28T21:54:12.484105+00:00",
+  "updated_at_utc": "2026-11-29T03:18:30.082311+00:00",
   "slate_date_et": "2026-11-28",
   "ratings_through_et": "2026-11-27",
   "teams": [
@@ -161,8 +161,11 @@
       "tip_at_utc": "2026-11-28T22:00:00+00:00",
       "away": "1610612753",
       "home": "1610612764",
-      "status": "scheduled",
-      "score": null,
+      "status": "final",
+      "score": [
+        116,
+        91
+      ],
       "forecasts": {
         "V1": {
           "model_version": "V1_reference",
@@ -187,8 +190,11 @@
       "tip_at_utc": "2026-11-28T23:00:00+00:00",
       "away": "1610612751",
       "home": "1610612766",
-      "status": "scheduled",
-      "score": null,
+      "status": "final",
+      "score": [
+        118,
+        116
+      ],
       "forecasts": {
         "V1": {
           "model_version": "V1_reference",
@@ -205,7 +211,7 @@
       "tip_at_utc": "2026-11-29T01:00:00+00:00",
       "away": "1610612754",
       "home": "1610612741",
-      "status": "scheduled",
+      "status": "live",
       "score": null,
       "forecasts": {
         "V1": {
@@ -231,7 +237,7 @@
       "tip_at_utc": "2026-11-29T01:00:00+00:00",
       "away": "1610612760",
       "home": "1610612749",
-      "status": "scheduled",
+      "status": "final",
       "score": null,
       "forecasts": {
         "V1": {
@@ -257,7 +263,7 @@
       "tip_at_utc": "2026-11-29T01:30:00+00:00",
       "away": "1610612755",
       "home": "1610612745",
-      "status": "scheduled",
+      "status": "live",
       "score": null,
       "forecasts": {
         "V1": {
@@ -633,25 +639,25 @@
     ]
   },
   "prospective": {
-    "graded": 69,
+    "graded": 70,
     "target": 200,
     "minimum": 20,
     "rows": [
       {
         "model": "PA3",
-        "n": 69,
-        "accuracy": 0.5797101449275363,
-        "brier": 0.22719172224768872,
-        "log_loss": 0.6424564011463902,
-        "margin_mae": 9.469319589241836
+        "n": 70,
+        "accuracy": 0.5857142857142857,
+        "brier": 0.22637112046448987,
+        "log_loss": 0.6408647366122862,
+        "margin_mae": 9.651834636556396
       },
       {
         "model": "V1",
-        "n": 69,
-        "accuracy": 0.5942028985507246,
-        "brier": 0.2213136459323515,
-        "log_loss": 0.6305008530312869,
-        "margin_mae": 9.41605930225352
+        "n": 70,
+        "accuracy": 0.6,
+        "brier": 0.22116058420227117,
+        "log_loss": 0.6302675771532421,
+        "margin_mae": 9.622071191231111
       }
     ]
   }
