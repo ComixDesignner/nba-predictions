@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-11-29T12:38:31.878172+00:00",
+  "updated_at_utc": "2026-11-29T20:56:08.802192+00:00",
   "slate_date_et": "2026-11-29",
   "ratings_through_et": "2026-11-28",
   "teams": [
@@ -161,7 +161,7 @@
       "tip_at_utc": "2026-11-29T20:30:00+00:00",
       "away": "1610612748",
       "home": "1610612739",
-      "status": "scheduled",
+      "status": "live",
       "score": null,
       "forecasts": {
         "V1": {
@@ -268,12 +268,20 @@
       "status": "scheduled",
       "score": null,
       "forecasts": {
+        "PA3": {
+          "model_version": "PA3_roster",
+          "home_probability": 0.8072485135481393,
+          "away_probability": 0.1927514864518607,
+          "home_margin": 11.256776917493912,
+          "recorded_at_utc": "2026-11-29T20:56:08.801909+00:00",
+          "injury_report_at_utc": "2026-11-29T20:45:00+00:00"
+        },
         "V1": {
           "model_version": "V1_reference",
           "home_probability": 0.8069680757841433,
           "away_probability": 0.1930319242158567,
           "home_margin": 11.415150743413054,
-          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
+          "recorded_at_utc": "2026-11-29T20:56:08.801909+00:00",
           "injury_report_at_utc": null
         }
       }
@@ -286,21 +294,21 @@
       "status": "scheduled",
       "score": null,
       "forecasts": {
+        "PA3": {
+          "model_version": "PA3_roster",
+          "home_probability": 0.626826052226293,
+          "away_probability": 0.37317394777370705,
+          "home_margin": 3.9271883952335243,
+          "recorded_at_utc": "2026-11-29T20:56:08.801909+00:00",
+          "injury_report_at_utc": "2026-11-29T20:45:00+00:00"
+        },
         "V1": {
           "model_version": "V1_reference",
           "home_probability": 0.6481018700040477,
           "away_probability": 0.35189812999595227,
           "home_margin": 4.743008129818293,
-          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
+          "recorded_at_utc": "2026-11-29T20:56:08.801909+00:00",
           "injury_report_at_utc": null
-        },
-        "PA3": {
-          "model_version": "PA3_roster",
-          "home_probability": 0.6220197548670485,
-          "away_probability": 0.3779802451329515,
-          "home_margin": 3.7567815438802294,
-          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
-          "injury_report_at_utc": "2026-11-29T12:30:00+00:00"
         }
       }
     },
@@ -312,21 +320,21 @@
       "status": "scheduled",
       "score": null,
       "forecasts": {
-        "V1": {
-          "model_version": "V1_reference",
-          "home_probability": 0.5080651093387956,
-          "away_probability": 0.49193489066120444,
-          "home_margin": 0.23512254874316318,
-          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
-          "injury_report_at_utc": null
-        },
         "PA3": {
           "model_version": "PA3_roster",
           "home_probability": 0.4437274690691233,
           "away_probability": 0.5562725309308767,
           "home_margin": -1.8832557010770636,
-          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
-          "injury_report_at_utc": "2026-11-29T12:30:00+00:00"
+          "recorded_at_utc": "2026-11-29T20:56:08.801909+00:00",
+          "injury_report_at_utc": "2026-11-29T20:45:00+00:00"
+        },
+        "V1": {
+          "model_version": "V1_reference",
+          "home_probability": 0.5080651093387956,
+          "away_probability": 0.49193489066120444,
+          "home_margin": 0.23512254874316318,
+          "recorded_at_utc": "2026-11-29T20:56:08.801909+00:00",
+          "injury_report_at_utc": null
         }
       }
     },
@@ -338,21 +346,21 @@
       "status": "scheduled",
       "score": null,
       "forecasts": {
-        "PA3": {
-          "model_version": "PA3_roster",
-          "home_probability": 0.884787960767533,
-          "away_probability": 0.11521203923246703,
-          "home_margin": 15.570167006915888,
-          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
-          "injury_report_at_utc": "2026-11-29T12:30:00+00:00"
-        },
         "V1": {
           "model_version": "V1_reference",
           "home_probability": 0.8782948956187583,
           "away_probability": 0.12170510438124171,
           "home_margin": 15.216504587444021,
-          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
+          "recorded_at_utc": "2026-11-29T20:56:08.801909+00:00",
           "injury_report_at_utc": null
+        },
+        "PA3": {
+          "model_version": "PA3_roster",
+          "home_probability": 0.8847219304296288,
+          "away_probability": 0.11527806957037123,
+          "home_margin": 15.564782473607785,
+          "recorded_at_utc": "2026-11-29T20:56:08.801909+00:00",
+          "injury_report_at_utc": "2026-11-29T20:45:00+00:00"
         }
       }
     },
@@ -369,15 +377,15 @@
           "home_probability": 0.6164753439538875,
           "away_probability": 0.3835246560461125,
           "home_margin": 3.5174285817135083,
-          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
-          "injury_report_at_utc": "2026-11-29T12:30:00+00:00"
+          "recorded_at_utc": "2026-11-29T20:56:08.801909+00:00",
+          "injury_report_at_utc": "2026-11-29T20:45:00+00:00"
         },
         "V1": {
           "model_version": "V1_reference",
           "home_probability": 0.6612590345950369,
           "away_probability": 0.3387409654049631,
           "home_margin": 5.186840447959421,
-          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
+          "recorded_at_utc": "2026-11-29T20:56:08.801909+00:00",
           "injury_report_at_utc": null
         }
       }
@@ -390,21 +398,21 @@
       "status": "scheduled",
       "score": null,
       "forecasts": {
+        "PA3": {
+          "model_version": "PA3_roster",
+          "home_probability": 0.20749886900367506,
+          "away_probability": 0.7925011309963249,
+          "home_margin": -10.070016196479894,
+          "recorded_at_utc": "2026-11-29T20:56:08.801909+00:00",
+          "injury_report_at_utc": "2026-11-29T20:45:00+00:00"
+        },
         "V1": {
           "model_version": "V1_reference",
           "home_probability": 0.16261063121695768,
           "away_probability": 0.8373893687830423,
           "home_margin": -12.725459800079197,
-          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
+          "recorded_at_utc": "2026-11-29T20:56:08.801909+00:00",
           "injury_report_at_utc": null
-        },
-        "PA3": {
-          "model_version": "PA3_roster",
-          "home_probability": 0.21303131395637825,
-          "away_probability": 0.7869686860436218,
-          "home_margin": -9.79297867990871,
-          "recorded_at_utc": "2026-11-29T12:38:31.877589+00:00",
-          "injury_report_at_utc": "2026-11-29T12:30:00+00:00"
         }
       }
     }
@@ -772,14 +780,14 @@
         "n": 73,
         "accuracy": 0.589041095890411,
         "brier": 0.22939097390988364,
-        "log_loss": 0.6493270162886897,
+        "log_loss": 0.6493270162886898,
         "margin_mae": 9.925326857304636
       },
       {
         "model": "V1",
         "n": 73,
         "accuracy": 0.6027397260273972,
-        "brier": 0.22385272525403643,
+        "brier": 0.2238527252540365,
         "log_loss": 0.638183236762788,
         "margin_mae": 9.963626349278957
       }
