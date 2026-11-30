@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-11-29T20:56:08.802192+00:00",
+  "updated_at_utc": "2026-11-30T02:58:28.560891+00:00",
   "slate_date_et": "2026-11-29",
   "ratings_through_et": "2026-11-28",
   "teams": [
@@ -161,8 +161,11 @@
       "tip_at_utc": "2026-11-29T20:30:00+00:00",
       "away": "1610612748",
       "home": "1610612739",
-      "status": "live",
-      "score": null,
+      "status": "final",
+      "score": [
+        124,
+        119
+      ],
       "forecasts": {
         "V1": {
           "model_version": "V1_reference",
@@ -187,8 +190,11 @@
       "tip_at_utc": "2026-11-29T21:00:00+00:00",
       "away": "1610612747",
       "home": "1610612763",
-      "status": "scheduled",
-      "score": null,
+      "status": "final",
+      "score": [
+        103,
+        95
+      ],
       "forecasts": {
         "V1": {
           "model_version": "V1_reference",
@@ -213,8 +219,11 @@
       "tip_at_utc": "2026-11-29T21:00:00+00:00",
       "away": "1610612738",
       "home": "1610612759",
-      "status": "scheduled",
-      "score": null,
+      "status": "final",
+      "score": [
+        105,
+        126
+      ],
       "forecasts": {
         "PA3": {
           "model_version": "PA3_roster",
@@ -239,8 +248,11 @@
       "tip_at_utc": "2026-11-29T22:00:00+00:00",
       "away": "1610612756",
       "home": "1610612762",
-      "status": "scheduled",
-      "score": null,
+      "status": "final",
+      "score": [
+        105,
+        112
+      ],
       "forecasts": {
         "V1": {
           "model_version": "V1_reference",
@@ -265,8 +277,11 @@
       "tip_at_utc": "2026-11-29T23:00:00+00:00",
       "away": "1610612753",
       "home": "1610612765",
-      "status": "scheduled",
-      "score": null,
+      "status": "final",
+      "score": [
+        108,
+        101
+      ],
       "forecasts": {
         "PA3": {
           "model_version": "PA3_roster",
@@ -291,8 +306,11 @@
       "tip_at_utc": "2026-11-29T23:00:00+00:00",
       "away": "1610612737",
       "home": "1610612752",
-      "status": "scheduled",
-      "score": null,
+      "status": "final",
+      "score": [
+        132,
+        108
+      ],
       "forecasts": {
         "PA3": {
           "model_version": "PA3_roster",
@@ -317,8 +335,11 @@
       "tip_at_utc": "2026-11-29T23:00:00+00:00",
       "away": "1610612743",
       "home": "1610612761",
-      "status": "scheduled",
-      "score": null,
+      "status": "final",
+      "score": [
+        105,
+        118
+      ],
       "forecasts": {
         "PA3": {
           "model_version": "PA3_roster",
@@ -343,7 +364,7 @@
       "tip_at_utc": "2026-11-29T23:00:00+00:00",
       "away": "1610612740",
       "home": "1610612757",
-      "status": "scheduled",
+      "status": "final",
       "score": null,
       "forecasts": {
         "V1": {
@@ -369,7 +390,7 @@
       "tip_at_utc": "2026-11-30T01:30:00+00:00",
       "away": "1610612746",
       "home": "1610612744",
-      "status": "scheduled",
+      "status": "live",
       "score": null,
       "forecasts": {
         "PA3": {
@@ -395,7 +416,7 @@
       "tip_at_utc": "2026-11-30T02:00:00+00:00",
       "away": "1610612750",
       "home": "1610612758",
-      "status": "scheduled",
+      "status": "live",
       "score": null,
       "forecasts": {
         "PA3": {
@@ -771,25 +792,25 @@
     ]
   },
   "prospective": {
-    "graded": 73,
+    "graded": 80,
     "target": 200,
     "minimum": 20,
     "rows": [
       {
         "model": "PA3",
-        "n": 73,
-        "accuracy": 0.589041095890411,
-        "brier": 0.22939097390988364,
-        "log_loss": 0.6493270162886898,
-        "margin_mae": 9.925326857304636
+        "n": 80,
+        "accuracy": 0.55,
+        "brier": 0.24042936368008655,
+        "log_loss": 0.6737297879285764,
+        "margin_mae": 10.371383173409807
       },
       {
         "model": "V1",
-        "n": 73,
-        "accuracy": 0.6027397260273972,
-        "brier": 0.2238527252540365,
-        "log_loss": 0.638183236762788,
-        "margin_mae": 9.963626349278957
+        "n": 80,
+        "accuracy": 0.575,
+        "brier": 0.23476104398852024,
+        "log_loss": 0.662276282794077,
+        "margin_mae": 10.386280409132889
       }
     ]
   }
